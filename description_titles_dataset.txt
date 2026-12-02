@@ -12,7 +12,7 @@ ETHNIC			Ethnicitiy as provided
 ARMCD			Sequence of treatments using treatment codes (A: Ranolazine, B: Dofetilide, C: Verapamil, D: Quinidine, E: Placebo)
 VISIT			Visit code, PERIOD-X-Dosing refers to the X'th dosing
 EXTRT			Treatment
-EXDOS			Dose of treatment
+EXDOSE			Dose of treatment
 EXDOSU			Unit of dose
 TPT			Nominal time-point, relative to dose. ECGs from the same nominal time-point or triplicate have same time-point
 BASELINE		Baseline Y/N
