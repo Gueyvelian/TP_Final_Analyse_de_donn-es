@@ -3,6 +3,8 @@ SEX			Sex either M (Male) or F (Female)
 AGE			Age in years at screening
 HGHT			Height in cm at screening
 WGHT			Weight in kg at screening
+ARMCD			Sequence of treatments using treatment codes (A: Ranolazine, B: Dofetilide, C: Verapamil, D: Quinidine, E: Placebo)
+EXTRT			Treatment
 RR			RR interval in ms
 PR			PR interval in ms
 QT			QT interval in ms
